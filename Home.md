@@ -26,6 +26,20 @@ Shard mechanics may change. This wiki reflects best known information at the tim
 
 ---
 
+## Official Resources
+
+Some shard information is maintained outside the wiki and may change faster than documentation.
+
+For the most up-to-date details on:
+- Client setup
+- Connection info
+- Starter rewards
+- Current events or patches
+
+Refer to the official Discord and staff announcements.
+
+---
+
 ## Where to Start
 
 ### 🆕 New Players

@@ -55,7 +55,20 @@ Start here:
 - **First Character Setup**
 - **Early Game Survival**
 
-These pages focus on avoiding early mistakes and understanding Immortal Realms-specific mechanics.
+These pages focus on avoiding early mistakes, understanding Immortal Realms-specific mechanics, and following the shard’s intended early-game progression.
+
+---
+
+## New Player Quick Start
+
+If you are new or returning after a long break, follow this path:
+
+**Training Room → Newbie Dungeon → Quest Hall → Open World**
+
+Skipping the Newbie Dungeon is strongly discouraged. It is designed to:
+- Teach Immortal Realms combat expectations
+- Introduce escalating difficulty safely
+- Fully equip your character for the wider world
 
 ---
 
@@ -69,15 +82,29 @@ These pages focus on avoiding early mistakes and understanding Immortal Realms-s
 
 ## Progression
 
-Immortal Realms is designed with a guided progression path for new players:
+Immortal Realms is built around a **designed onboarding and progression path** for new players. Characters are not expected to wander blindly or guess what to do next.
 
-1. **Training Room** – Safe area to train skills, pets, and learn shard systems
-2. **Young Player Dungeon** - A guided early-game dungeon where new characters complete repeatable contracts to earn a full beginner armor set before > progressing further.
-3. **Quest Hall** – Structured quests that provide rewards and direction
-4. **The World** – Open exploration, combat, and long-term progression
+The recommended progression flow is:
 
-New players are expected to begin in the Training Room before venturing into the wider world.
+1. **Training Room**  
+   A safe starting area where players can train combat skills, pets, and learn shard-specific mechanics. Vendor stones, storage, and training tools are available here.
 
+2. **Newbie Dungeon (Apprentice Trial)**  
+   A structured early-game dungeon where players complete a guided combat trial. Through a series of escalating encounters, players earn a **full Blessed Apprentice armor, shield, and weapon set**, along with gold rewards.  
+   This dungeon is considered a **core part of new player progression** and should be completed before moving on.
+
+3. **Quest Hall**  
+   After completing the Newbie Dungeon, players can begin structured quests that provide direction, rewards, and further exposure to the world.
+
+4. **The World**  
+   Open exploration, hunting, crafting, PvM, PvP, and long-term character progression across Britannia.
+
+---
+
+For a complete walkthrough of early progression, see:
+- **Newbie Dungeon (Apprentice Trial)**
+- **Apprentice Gear Set**
+- **Quest Hall**
 
 ---
 

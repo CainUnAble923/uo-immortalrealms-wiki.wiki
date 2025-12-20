@@ -85,6 +85,35 @@ Important shard rules are often explained here.
 
 ---
 
+## The Training Room (Your First Stop)
+
+When you first enter Immortal Realms, you will be placed in the **Training Room**.
+
+The Training Room is a safe, public area designed for new and returning players to:
+
+- Train combat skills using training elementals
+- Train pets safely
+- Train animal taming using the *Tamer’s Little Helper*
+- Access training weapons and tools
+- Use item donation boxes for new players
+- Access vendor stones
+- Meet and interact with other players
+
+This area is considered the **main public hub** of the shard.
+
+---
+
+## When to Leave the Training Room
+
+You should remain in the Training Room until you:
+- Understand basic shard mechanics
+- Feel comfortable with combat or pet control
+- Have trained your core skills to a functional level
+
+Once ready, your next destination is the **Quest Hall**.
+
+---
+
 ## Immediate Do / Don’t List
 
 ### ✅ Do This Early

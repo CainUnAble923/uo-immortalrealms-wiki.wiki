@@ -162,6 +162,19 @@ Optimization comes later.
 
 ---
 
+## Early Armor Progression
+
+Immortal Realms provides a **beginner armor set** through the Newbie / Young Player Dungeon.
+
+New characters are expected to:
+- Train in the Training Room
+- Complete the Newbie Dungeon contract loop
+- Earn their first full armor set before entering the wider world
+
+This armor is repeatable and can also be used to create backup sets or gear future Mercs.
+
+---
+
 ## Planning for Future Characters
 
 Your first character supports your second.

@@ -67,11 +67,16 @@ These pages focus on avoiding early mistakes and understanding Immortal Realms-s
 
 ---
 
-### 📈 Progression
-- PvM Progression
-- Crafting Progression
-- Solo vs Group Play
-- Recommended Activities
+## Progression
+
+Immortal Realms is designed with a guided progression path for new players:
+
+1. **Training Room** – Safe area to train skills, pets, and learn shard systems
+2. **Quest Hall** – Structured quests that provide rewards and direction
+3. **The World** – Open exploration, combat, and long-term progression
+
+New players are expected to begin in the Training Room before venturing into the wider world.
+
 
 ---
 

@@ -1,117 +1,129 @@
 # New Player – Getting Started & Connecting
 
-This guide walks new and returning players through **connecting to Ultima Online: Immortal Realms**, logging in for the first time, and understanding what to do (and what to avoid) in your first session.
+This guide explains how to **connect to Ultima Online: Immortal Realms**, what to expect on your first login, and how to avoid common early mistakes.
 
-If you have not played Ultima Online recently, or are new to custom shards, read this page fully before creating your first character.
-
----
-
-## What You Need Before Connecting
-
-To play on Immortal Realms, you will need:
-
-- An Ultima Online client
-- A compatible launcher or patcher (if required by the shard)
-- The Immortal Realms shard address
-- A stable internet connection
-
-Specific client versions or launchers may change over time. If something does not work as described here, check shard announcements or community channels.
+Immortal Realms is a **custom shard**. If you are coming from official Ultima Online or another shard, assume that many systems behave differently until confirmed otherwise.
 
 ---
 
-## Installing the Ultima Online Client
+## Before You Begin
 
-Most players use one of the following:
-- A classic Ultima Online client
-- A shard-recommended launcher or patched client
+You should expect to use:
+- A supported Ultima Online client
+- The official Immortal Realms Discord
+- Shard-specific rules and mechanics
 
-If the shard provides a custom launcher or patcher, **use it**. It ensures required files, maps, and art are correct.
-
-Do not install multiple shards into the same client folder unless you understand how client patching works.
-
----
-
-## Adding the Immortal Realms Shard
-
-Once your client is installed:
-
-1. Open your Ultima Online client or launcher
-2. Add a new shard/server entry
-3. Enter the shard address provided by Immortal Realms
-4. Save the entry
-
-If you see connection errors:
-- Verify the address is correct
-- Make sure your firewall is not blocking the client
-- Confirm the shard is currently online
+The wiki provides structure and explanations. **Discord provides live, authoritative details.**
 
 ---
 
-## Creating Your Account
+## Recommended Client
 
-On first connection:
-- You will be prompted to create an account
-- Choose a username and password you can remember
-- Some shards may require email verification or approval
+Immortal Realms **strongly recommends using ClassicUO**.
 
-Account creation rules are shard-specific. Follow any on-screen instructions carefully.
+ClassicUO provides:
+- Better performance and stability
+- Modern UI scaling and customization
+- Improved macro and targeting support
+- Better compatibility with custom shard systems
+
+Other clients may work, but ClassicUO is the most commonly supported and tested option.
+
+---
+
+## Installing the Client
+
+Install your client following the instructions provided in the official Discord.
+
+If a launcher, patcher, or custom files are required:
+- Use only shard-approved tools
+- Do not mix multiple shards in the same client folder unless you understand the risks
+
+Incorrect or missing files are one of the most common causes of connection and map issues.
+
+---
+
+## Shard Connection Details
+
+Immortal Realms uses **custom connection settings**.
+
+Shard address, port, encryption, and patch requirements are maintained in the **official Discord** and may change over time.
+
+If you experience connection issues:
+- Recheck the posted connection details
+- Confirm the shard is online
+- Verify firewall or antivirus software is not blocking the client
+
+Avoid relying on old forum posts or third-party lists for connection info.
+
+---
+
+## Creating an Account
+
+On first connection, you will be prompted to create an account.
+
+- Choose a username and password you will remember
+- Follow any on-screen instructions carefully
+- Some features may be unlocked progressively
+
+Account rules and limits are shard-specific.
 
 ---
 
 ## Creating Your First Character
 
-When creating your first character:
+Your first character is a **learning character**, not a final build.
 
-- Do **not** overthink your build
-- Early mistakes are normal and expected
-- Most shards allow skill resets or retraining later
+Do not worry about optimization yet.
 
-### General Tips
-- Avoid dumping all points into one skill unless advised
-- Read skill descriptions carefully
-- Starting stats matter less than learning the shard
+General advice:
+- Pick a simple, forgiving playstyle
+- Avoid complex or niche builds
+- Expect to learn by doing
 
-A more detailed breakdown is covered in **First Character Setup**.
+A detailed breakdown is covered in **First Character Setup**.
 
 ---
 
 ## First Login: What to Expect
 
-On your first login, you may encounter:
-- A starting area or shelter
-- A help gump or welcome message
-- Starter items or gold
-- Basic instructions or quests
+On your first login, you may see:
+- A starting or shelter area
+- Welcome messages or help gumps
+- Starter items, gold, or equipment
+- Instructions or beginner tasks
 
-Take time to **read all messages**. Important shard-specific rules are often explained here.
+**Read everything carefully.**  
+Important shard rules and mechanics are often explained here.
 
 ---
 
 ## Immediate Do / Don’t List
 
-### ✅ Do This
-- Read any help gumps or books you receive
-- Learn how to open your paperdoll, backpack, and skills
-- Find a bank and understand how to store items
+### ✅ Do This Early
+- Read any help gumps, books, or messages
+- Learn how to open your backpack, skills, and paperdoll
+- Locate a bank and store valuables
 - Ask questions in public or help channels if available
+- Join and monitor the official Discord
 
 ### ❌ Avoid This Early
-- Carrying everything you own at once
+- Carrying all your possessions at once
 - Exploring dangerous areas immediately
-- Assuming this shard works like others you’ve played
+- Assuming mechanics match other shards
 - Attacking players or creatures without understanding consequences
 
 ---
 
 ## Death and Loss (Early Warning)
 
-Death mechanics vary by shard.
+Death mechanics on Immortal Realms may differ significantly from other shards.
 
-Before leaving the starting area, understand:
+Before leaving safe areas, make sure you understand:
 - What happens to your items on death
-- Whether insurance exists
-- How resurrection works
-- Whether guards protect towns
+- Whether insurance exists and how it works
+- How resurrection functions
+- How guards and protected zones behave
 
 This is covered in detail in **Early Game Survival**.
 
@@ -119,21 +131,28 @@ This is covered in detail in **Early Game Survival**.
 
 ## Getting Help
 
-If you are stuck:
-- Use in-game help channels if available
-- Check the wiki
-- Ask experienced players
-- Review shard announcements or community resources
+If you get stuck:
+- Ask in-game if help channels are available
+- Check the wiki for structured explanations
+- Use the official Discord for connection and rule questions
 
-Most players are willing to help new arrivals who ask respectfully.
+Most experienced players are willing to help new arrivals who ask respectfully.
 
 ---
 
 ## What to Read Next
 
-Once you are connected and logged in, continue with:
+After successfully connecting and logging in:
 - **First Character Setup**
 - **Early Game Survival**
 - **Shard Mechanics Overview**
 
-These pages will save you time, gold, and frustration.
+These pages will help you survive long enough to learn the shard properly.
+
+---
+
+## Final Note
+
+Immortal Realms rewards patience and learning.
+
+Take your time, read instructions, and do not rush into danger.

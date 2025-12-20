@@ -73,15 +73,18 @@ For guidance, see:
 
 ---
 
-## First Login: What to Expect
+## Your First Login Flow
 
-On first login, you may see:
-- A starting or protected area
-- Welcome messages or help gumps
-- Starter items or equipment
+When you first enter Immortal Realms, you are placed in the **Training Room**.
 
-**Read everything carefully.**  
-Important shard rules are often explained here.
+Your intended early path is:
+1. **Training Room** – Learn mechanics and train safely
+2. **Newbie / Young Player Dungeon** – Complete the armor contract loop
+3. **Quest Hall** – Begin structured questing
+4. **The World** – Open exploration
+
+New players are strongly encouraged to complete the Newbie Dungeon armor progression before moving on.
+
 
 ---
 

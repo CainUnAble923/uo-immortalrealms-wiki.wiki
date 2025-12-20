@@ -137,6 +137,19 @@ After creation:
 
 ---
 
+## Training Your First Character
+
+Immortal Realms provides a **Training Room** specifically for early skill development.
+
+New characters are expected to:
+- Train combat skills using training elementals
+- Train pets in a controlled environment
+- Use shard-provided training tools where available
+
+This allows you to experiment with skills and playstyles safely before entering the wider world.
+
+--
+
 ## Early Focus
 
 In your first sessions, prioritize:

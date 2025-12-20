@@ -2,175 +2,196 @@
 
 This guide helps new players create a **functional, forgiving first character** on Ultima Online: Immortal Realms.
 
-Your first character does **not** need to be perfect. The goal is to survive, learn shard mechanics, and generate enough resources to support future characters.
+Your first character is a **learning character**, not a final or optimized build. The goal is to survive, understand shard mechanics, and establish yourself well enough to support future characters.
 
 ---
 
-## General Philosophy
+## Important Note on Custom Mechanics
 
-Your first character should be:
-- Easy to play
+Immortal Realms uses **custom skill systems and balance**.
+
+Skill caps, effectiveness, stat interactions, and progression may differ significantly from official Ultima Online or other shards. Always assume shard-specific behavior unless explicitly confirmed otherwise.
+
+Avoid copying templates from other shards without understanding how Immortal Realms differs.
+
+---
+
+## Philosophy for Your First Character
+
+Your first character should prioritize:
+
+- Survivability
+- Simplicity
 - Low maintenance
-- Able to survive mistakes
-- Capable of earning gold or resources
+- Consistent progress
+- Learning shard systems safely
 
-Avoid glass-cannon or highly specialized builds early. Complexity can come later.
-
----
-
-## Choosing a Character Type
-
-Most new players succeed fastest with one of the following playstyles:
-
-### 🧍 Melee / Hybrid
-- Simple combat loop
-- Good survivability
-- Forgiving positioning
-- Less dependence on reagents or mana
-
-Good for players returning after a long break.
+Complex, high-risk, or late-game-focused builds are better saved for later characters.
 
 ---
 
-### 🧙 Mage / Caster
+## Choosing a Playstyle
+
+Most new players succeed fastest with one of the following approaches.
+
+### 🧍 Melee or Hybrid Characters
+- Straightforward combat
+- Higher durability
+- Less reliance on mana or reagents
+- Forgiving of positioning mistakes
+
+Recommended for returning players or those unfamiliar with shard mechanics.
+
+---
+
+### 🧙 Mage or Caster Characters
 - Strong utility and control
-- Requires mana and reagent management
+- Requires mana, reagent, and positioning awareness
 - More fragile early on
 
-Better if you are comfortable with spellcasting and positioning.
+Better suited for players comfortable with spellcasting and risk management.
 
 ---
 
-### 🐾 Pet or Summon-Based
-- Pets or summons tank damage
+### 🐾 Pet or Summon-Based Characters
+- Pets or summons absorb damage
 - Lower personal risk
-- Requires understanding pet control and healing
+- Requires understanding control, healing, and pet loss mechanics
 
-Often strong, but may have shard-specific rules or limits.
-
----
-
-## Starting Skills: What Matters Most
-
-Skill systems vary by shard, but these principles hold:
-
-### Core Combat Skill
-Pick **one primary combat skill** to start with:
-- Weapon skill
-- Spellcasting skill
-- Pet control skill
-
-Do not split heavily across multiple combat skills early.
+Often powerful, but may involve shard-specific rules or limits.
 
 ---
 
-### Survival Skills (Highly Recommended)
-At least one of the following:
+## Starting Skills: What Actually Matters
+
+### Pick One Core Combat Focus
+Choose **one primary combat path**:
+- A weapon skill
+- A casting skill
+- A pet-control-focused path
+
+Avoid spreading points across multiple combat roles early.
+
+---
+
+### Add at Least One Survival Layer
+Strongly recommended:
 - Healing or recovery skill
-- Defensive skill
+- Defensive skill or mitigation
 - Mobility or escape option
 
-Survival keeps your gold, time, and sanity intact.
+Survival preserves time, gold, and gear.
 
 ---
 
-### Utility Skills (Nice to Have)
-- Looting or carrying support
-- Detection or awareness skills
-- Resource or crafting basics
-
-Utility skills can often be trained later.
+### Utility Skills Can Wait
+Looting, crafting, and niche utility skills are valuable, but often easier to add later once you understand the shard.
 
 ---
 
 ## Stats: Strength, Dexterity, Intelligence
 
-Do not over-optimize stats at character creation.
+Do not over-optimize stats at creation.
 
-### General Guidance
-- Strength helps survivability and carry weight
-- Dexterity affects speed, stamina, and some skills
-- Intelligence supports mana and spellcasting
+General guidance:
+- **Strength** improves survivability and carry capacity
+- **Dexterity** affects speed, stamina, and some combat interactions
+- **Intelligence** supports mana and spellcasting
 
-Balanced stats are safer for a first character unless you know exactly what you’re doing.
+Balanced stats are safer for a first character unless you know exactly why you are specializing.
 
 ---
 
-## What NOT to Do at Creation
+## Common Creation Mistakes to Avoid
 
-Avoid these common mistakes:
-- Maxing niche skills you don’t understand yet
+Avoid these early pitfalls:
 - Building around late-game mechanics
-- Copying templates from other shards without checking differences
-- Assuming respecs are free or unlimited
+- Maxing niche or unfamiliar skills
+- Assuming free or unlimited respecs
+- Copying “meta” builds without shard context
+- Ignoring survival in favor of damage
 
-You can always optimize later.
+Mistakes at creation are survivable, but avoiding them saves time.
 
 ---
 
 ## Starting Gear and Items
 
-Your starting equipment is temporary.
+Starter equipment is **temporary**.
 
 Focus on:
-- Understanding what each item does
-- Learning how durability, loss, and repair work
-- Banking valuables early
+- Learning how gear loss works
+- Understanding durability and repair
+- Banking valuables early and often
 
-Do not emotionally attach to starter gear.
+Do not emotionally attach to starting gear.
 
 ---
 
 ## Naming Your Character
 
-Pick a name you’re comfortable seeing long-term.
-- Avoid offensive or joke names
-- Some shards enforce naming rules
-- Renaming later may not be easy
+Choose a name you are comfortable keeping.
 
-Your first character often becomes your “main” by default.
+- Offensive or joke names may be restricted
+- Renaming later may not be possible or easy
+- Your first character often becomes your default identity
+
+Pick something you won’t regret.
 
 ---
 
 ## First Login Checklist
 
-After creation:
-- Open your skill menu
-- Lock or manage skills as needed
-- Learn how to open your backpack and bank
-- Read any books, notes, or gumps you receive
-- Store extra items before exploring
+After creating your character:
 
-Understanding the UI early prevents costly mistakes.
+- Open your skill menu and understand skill locks
+- Review your stats and skills
+- Learn how to open your backpack and bank
+- Read all books, notes, or gumps you receive
+- Store excess items before exploring
+
+Understanding the UI early prevents avoidable losses.
 
 ---
 
-## Planning for Character Two
+## Early Focus: What Matters Most
+
+In your first sessions, prioritize:
+- Staying alive
+- Learning shard rules and mechanics
+- Securing basic gold and supplies
+- Understanding death, loss, and travel risks
+
+Power and optimization come later.
+
+---
+
+## Planning for Your Next Character
 
 Your first character supports your second.
 
-As you play, think about:
-- What you enjoy doing
+As you play, take note of:
+- What you enjoy
 - What feels limiting
-- What skills seem valuable but missing
+- Which systems seem valuable but missing
 
-Your second character can be more specialized and powerful.
+Future characters can be more specialized and powerful once you understand the shard.
 
 ---
 
 ## What to Read Next
 
-Once your character is created:
+After creating your character:
 - **Early Game Survival**
 - **Shard Mechanics Overview**
 - **Progression Paths**
 
-These pages explain how to stay alive and grow efficiently.
+These pages explain how to stay alive and grow efficiently on Immortal Realms.
 
 ---
 
 ## Final Reminder
 
-Your first character is a learning tool, not a final product.
+Your first character is a tool for learning.
 
 Survive first. Optimize later.

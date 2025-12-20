@@ -72,8 +72,9 @@ These pages focus on avoiding early mistakes and understanding Immortal Realms-s
 Immortal Realms is designed with a guided progression path for new players:
 
 1. **Training Room** – Safe area to train skills, pets, and learn shard systems
-2. **Quest Hall** – Structured quests that provide rewards and direction
-3. **The World** – Open exploration, combat, and long-term progression
+2. **Young Player Dungeon** - A guided early-game dungeon where new characters complete repeatable contracts to earn a full beginner armor set before > progressing further.
+3. **Quest Hall** – Structured quests that provide rewards and direction
+4. **The World** – Open exploration, combat, and long-term progression
 
 New players are expected to begin in the Training Room before venturing into the wider world.
 

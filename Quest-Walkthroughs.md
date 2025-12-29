@@ -3,8 +3,11 @@ Below are the different quest walkthroughs that are currently in the Quest Hall 
 <br/><br/>
 Currently listed are quests that are around the outer walls of the hall (exceptions being the insane clown posse and the fishtank crafter). This page is currently ongoing with edits and contributions. Highest level markers are estimated from seeing the enemies in the quests, quests without enemies are listed as "N/A".
 <br/><br/>
+Added along-side the quest giver names are shorter versions of the quests for easier dialog about said quests.
+<br/><br/>
+
 ***
-# **Zoey the Virtues**
+# **Zoey the Virtues | (Virtues Quest)**
 <img width="212" height="123" alt="quest giver" src="https://github.com/user-attachments/assets/337c24cf-9529-40f8-a353-d991da27e7b0" />
 
 `Highest enemy level: 1835`
@@ -55,28 +58,78 @@ Left is the robe you'd be doing the quest for, on display in front of the quest 
 <br/><br/>
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Arriana Loveliss The Queen's Maiden**
+# **Arriana Loveliss The Queen's Maiden | (Arriana Quest)**
+<img width="111" height="130" alt="Quest giver" src="https://github.com/user-attachments/assets/844f3523-9206-4d22-8661-88b90389e34d" />
+
+`Highest enemy level: 80`<br/>
+
+> "Arriana opens the conversation with a legend about her lineage.<br/><br/>
+> I was once told by my mother that our family had possessed a heirloom of magical powers. Rumor has it, that when the age of Inquisitors was upon us, and all magic was being destroyed, that my family broke it down into parts and spread it amongst our relatives.<br/><br/>
+> But alas, I have no idea where the pieces have gone. My good traveler, will you help me re-unite the pieces so I may restore this heirloom once again? I know from Diary entries that the pieces were dispersed among three of our ancestors...<br/><br/>
+> Individually, these items are common and mean nothing. But if thou art honorable enough to bring the joined pieces to me, I shall restore it with the instructions left to me, and make you a duplicate for your troubles.<br/><br/>
+> To help you with this I will give you my jewelry box to rejoin the pieces, just double click on it with the pieces in your sack and they will join to become one.<br/><br/>
+> My uncle has a farm somewhere in...<br/><br/>
+> Hmmm, all I can remember is this phrase my mom told me.<br/><br/>
+> It's not where the sun dims but where the...<br/><br/>
+> Sorry I don't remember the rest of it, maybe you can figure it out for me<br/><br/>
+> Bring me back all the pieces and I will be forever in your debt."
+
+<br/><br/>
+For this quest, you will be given an "Ancient Jewlery Box" (pictured below). Your task is to find two pieces of the family heirloom, put them into the box, then give it back to the original quest giver.<br/><br/>
+<img width="182" height="130" alt="Ancient box" src="https://github.com/user-attachments/assets/69a573cb-6740-4bb5-9266-e53924bf047c" /><br/><br/>
+
+***
+
+<details><summary>**Spoiler**  Uncle John location and Quest Step   **Spoiler**</summary><br/><br/>
+Uncle John's location was difficult to find originally (didn't know where the farm was in moonglow), but after looking at the official Discord, I found the farm all the way south of Moonglow, past the royal zoo (Map below)<br/><br/>
+<img width="411" height="360" alt="Uncle john location" src="https://github.com/user-attachments/assets/45ab45aa-357c-4322-98f9-de51e25b1117" /><br/><br/>
+You will need to talk to Uncle John, then he will ask you to kill savage bunnies for a green carrot<br/><br/>
+<img width="266" height="165" alt="Uncle John" src="https://github.com/user-attachments/assets/062815e1-d92e-4147-9cfe-e00824d23af0" />
+<img width="265" height="107" alt="savage bunny" src="https://github.com/user-attachments/assets/334e5827-b773-4d4e-86b7-099124d5c9ed" />
+
+
+<br/><br/>
+Once you give the carrot to Uncle John, he will give you a book with additional clues to continue the quest, alongside one of the pieces required for the quest.
+</details>
+
+***
+
+<details><summary>**Spoiler**  Grandpa Tam Location and Quest Step   **Spoiler**</summary><br/><br/>
+
+</details>
+
+***
+<details><summary>**Spoiler**  Aunt June Location and Quest Step   **Spoiler**</summary><br/><br/>
+
+</details>
+
+***
+<details><summary>**Spoiler**  Arriana Quest Reward Gallery   **Spoiler**</summary><br/><br/>
+
+</details>
+
+***
+<br/>
+
+Once you have combined all of the items given to you by the different quest npcs, you will need to return to Arriana and drop the item onto her character, this will complete the quest and give you your reward!
+
+ <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
+# **Wyrm Soul Quest Stone | (Wyrm Soul Quest)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Wyrm Soul Quest Stone**
+# **Mike the Teller of Diablo | (Teller of Diablo)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Mike the Teller of Diablo**
-`Highest enemy level:`
-
-_In progress_
-
- <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
-
-# **Lady Steff Jupiter Warrior**
+# **Lady Steff Jupiter Warrior | (Jupiter Quest)**
 <img width="151" height="146" alt="Quest giver" src="https://github.com/user-attachments/assets/40a9b446-84fc-40b8-b43e-65153ed78156" />
 
 `Highest enemy level:~350`<br/>
@@ -128,7 +181,7 @@ In progress
 <br/><br/>
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Zelda Princess of Hyrule**
+# **Zelda Princess of Hyrule | (Zelda Quest)**
 `Highest enemy level:`
 
 _In progress_
@@ -137,7 +190,7 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Magicus the Master of the Magi**
+# **Magicus the Master of the Magi | (Magi Quest)**
 <img width="147" height="128" alt="Magi Quest giver" src="https://github.com/user-attachments/assets/4b24b321-738c-4ee3-b97b-db78bb7681cb" /><br/>
 `Highest enemy level: ~250`
 > "Master Of the Magis looks at you<br/><br/>
@@ -197,112 +250,112 @@ In-Progress
 
 
 
-# **Gastin the Crazed Farmer**
+# **Gastin the Crazed Farmer | (Crazy Farmer Quest)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Halleg The Old Fool & Sir Kenshin the Nobelman**
+# **Halleg The Old Fool & Sir Kenshin the Nobelman | (Gwenno Quest)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Ken the Gibberling Hunter**
+# **Ken the Gibberling Hunter | (Gibberling Hunter Quest)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Therasa The Miner's Wife**
+# **Therasa The Miner's Wife | (Miner's Wife Quest)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Jones the Farmer**
+# **Jones the Farmer | (Farmer Jones Quest)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Knoland the Royal Alchemist
+# Knoland the Royal Alchemist | (Royal Alchemist Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Hokage Tsunade
+# Hokage Tsunade | (Hokage Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Lord Nyte Hawk Corpse Nyte Armor Crafter
+# Lord Nyte Hawk Corpse Nyte Armor Crafter | (Nyte Armor Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Ancient Titan
+# Ancient Titan | (Titan Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Feron the Worried Smithy
+# Feron the Worried Smithy | (Worried Smithy Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Sates the Mind Reader
+# Sates the Mind Reader | (Mind Reader Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Lord Onyx Crafter of the Abyss
+# Lord Onyx Crafter of the Abyss | (Abyssal Crafter Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Nanako The Queen of Snow Lady
+# Nanako The Queen of Snow Lady | (Snow lady Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Gandalf
+# Gandalf | (Gandalf Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Tony the Horse Rider
+# Tony the Horse Rider | (Horse Rider Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Vladamir Collector of Uniques
+# Vladamir Collector of Uniques | (Vladamir Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -316,42 +369,42 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Sprite the Pet Shop Owner
+# Sprite the Pet Shop Owner | (Pet Shop Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Deaths Reaper *Master of Death*
+# Deaths Reaper *Master of Death* | (Deaths Reaper Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Sergio Redegalli The Master Glassblower
+# Sergio Redegalli The Master Glassblower | (Master Glassblower Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Handy the Artist
+# Handy the Artist | (Handy the Artist Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Larry the Swift
+# Larry the Swift | (Swift Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# John Aubrey An Old Archeologist
+# John Aubrey An Old Archeologist | (Archeologist Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -365,7 +418,7 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# Ethan *the Fishtank Crafter*
+# Ethan *the Fishtank Crafter | (Fishtank Quest)*
 `Highest enemy level:`<br/><br/>
 <img width="231" height="172" alt="Fishtank quest giver" src="https://github.com/user-attachments/assets/0682be4c-5cfd-46c6-be4b-d1767c9ecd2e" /><br/>
 

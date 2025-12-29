@@ -70,7 +70,7 @@ The Guard of Jupiter monster is located right as you teleport to Labrinth, Malas
 ***
 
 Since this quest only requires two items --two monsters killed, it can be pretty quick, which is good because unless you are running a gargoyle character, you may need to do this quest a few times (per player reports/my own experience, it's very common to get a gargoyle only piece). 
-
+<br/><br/>
 Below are the rewards from this quest:<br/>
 
 ***
@@ -80,6 +80,7 @@ In progress
 </details>
 
 ***
+<br/><br/>
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 # **Zelda Princess of Hyrule**
@@ -318,8 +319,17 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 # Ethan *the Fishtank Crafter*
-`Highest enemy level:`
+`Highest enemy level:`<br/><br/>
+<img width="231" height="172" alt="Fishtank quest giver" src="https://github.com/user-attachments/assets/0682be4c-5cfd-46c6-be4b-d1767c9ecd2e" /><br/>
 
+> "Hello, so your interested in my Ultimate FishTanks? I've run out of a Special Keg of Paint I needed to create more of them! So, if your willing to help me, I shall give you one of my Ultimate FishTanks for free!
+> To create this keg of paint you will need to gather 3 items. Once you have the 3 items, you will need to dbl click on the basket that I will give you to combine into the keg of paint.
+> This Keg Crafter, lives outside of the town of Vesper. Be warned, he may not want to help so easy, lord knows he is a grouchy old man and may insult you.
+> Please obtain for me a full keg of paint and I will be forever in your debt. Here is the basket. Return to me when you have a Full Paint Keg."
+
+<br/><br/>
+This quest is a long one and rewards you with the large fish tank that's right behind the quest giver. Long story short, this is a fetch quest where you must kill an enemy, pick up the item, a book will appear in your inventory to the location of another npc that asks you to retrieve another item by killing another enemy, to ultimately combine into a keg of paint, of which, you will drop onto the initial quest giver.
+***
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->

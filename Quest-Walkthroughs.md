@@ -1,10 +1,9 @@
 <br/><br/>
 Below are the different quest walkthroughs that are currently in the Quest Hall (located in the misc. category in the moongate). It's encouraged to experience these quests for yourself using the hints in-game, however, you may get stuck, so direct information will be marked with a spoiler.
-
+<br/><br/>
 Currently listed are quests that are around the outer walls of the hall (exceptions being the insane clown posse and the fishtank crafter). This page is currently ongoing with edits and contributions. Highest level markers are estimated from seeing the enemies in the quests, quests without enemies are listed as "N/A".
 <br/><br/>
 ***
-
 # **Zoey the Virtues**
 <img width="212" height="123" alt="quest giver" src="https://github.com/user-attachments/assets/337c24cf-9529-40f8-a353-d991da27e7b0" />
 
@@ -13,10 +12,19 @@ Currently listed are quests that are around the outer walls of the hall (excepti
 > "Hi there I have a task for you to help me with. Seems there is an ancient tiger on the loose who has stolen all the Virtues. I will need you to kill him and return them to me and I will reward you well. <br/><br/>
 > I hear this Ancient Tiger is somewhere around Hythloth"
 
-<br/><br/>
-This quest can be tedious. You have to find and kill the ancient tiger outside Hythloth, loot the 8 virtues, and turn in the quest. Luckily, you only need to kill the one enemy, but its level varies widely, and it's best to prepare for its highest level.
+<br/>
+This quest can be tedious.<br/> You have to find and kill the ancient tiger outside Hythloth, loot the 8 virtues, and turn in the quest. Luckily, you only need to kill the one enemy, but its level varies widely, and it's best to prepare for its highest level.<br/><br/>
 
-<details><summary>**Spoiler**   Virtue Items Needed for the Quest   **Spoiler**</summary>
+***
+
+<details><summary>**Spoiler**   Ancient Tiger w/ Location   **Spoiler**</summary><br/><br/>
+<img width="307" height="118" alt="ancient tiger" src="https://github.com/user-attachments/assets/fb334644-9862-4336-941b-4506ececed7a" /><br/><br/>
+As soon as you teleport to Hythloth, go immediately west along the mountain, don't go into the dungeon. You will see a cave entrance on the mountain, the tiger's nameplate may also show up as well.<br/><br/>
+</details>
+
+***
+
+<details><summary>**Spoiler**   Virtue Items Needed for the Quest   **Spoiler**</summary><br/><br/>
 <img width="85" height="65" alt="Honesty Item" src="https://github.com/user-attachments/assets/b7c6f5c1-12e8-41a7-b732-0c81fb03bf6f" />
 <img width="85" height="65" alt="Honor item" src="https://github.com/user-attachments/assets/20d1e22f-c5bc-4bc6-82bb-d541edbe0778" />
 <img width="85" height="65" alt="Humility item" src="https://github.com/user-attachments/assets/afc920cc-08d5-4f3a-a5b2-8f9fccd0af2f" />
@@ -25,12 +33,26 @@ This quest can be tedious. You have to find and kill the ancient tiger outside H
 <img width="85" height="65" alt="Valor item" src="https://github.com/user-attachments/assets/f6a40ad2-2ffd-413f-a8b8-7f70b0d2fb78" />
 <img width="85" height="65" alt="Spirituality Item" src="https://github.com/user-attachments/assets/5104116d-0590-42c4-a6c1-e3d62a8f107d" />
 <img width="85" height="65" alt="Compassion item" src="https://github.com/user-attachments/assets/1609a929-09e7-4fa2-8058-714fcb7d963b" />
-
+<br/><br/>
+These are the virtue tile items that are needed, you need all 8 to turn in the quest. There's a possibility of a white tiger egg dropping from the tiger itself, which you'll receive as a reward from turning in the quest
+<br/><br/>
+<img width="153" height="126" alt="empty virtues bag" src="https://github.com/user-attachments/assets/94cd224f-4a56-4d38-bf32-af8ea404c22d" />
+<img width="163" height="127" alt="full virtues box" src="https://github.com/user-attachments/assets/287a1c9f-7cea-45d3-913f-49ef615b5271" /><br/><br/>
+The bag on the left is what you are given at the beginning of the quest -as soon as you talk to the NPC. The right bag is when it's full of all 8 different virtues.
 </details>
 
+***
+<details><summary>**Spoiler**  Virtues Reward Gallery   **Spoiler**</summary><br/><br/>
+<img width="271" height="617" alt="tiger robe reward" src="https://github.com/user-attachments/assets/dc2c07d2-6f38-4944-9947-fe1f4ad9e1fb" />
+<img width="140" height="70" alt="tiger eggs" src="https://github.com/user-attachments/assets/1c5c8d65-a344-4236-9ccf-46d18c02d1d9" />
+<img width="263" height="180" alt="white tiger hatchling" src="https://github.com/user-attachments/assets/9b8c9dd9-56ab-4adc-b4a0-900704a44892" />
+<br/><br/>
+
+Left is the robe you'd be doing the quest for, on display in front of the quest giver, as well as the white tiger eggs (and the evo tiger that comes from it)
+</details>
 
 ***
-
+<br/><br/>
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 # **Arriana Loveliss The Queen's Maiden**
@@ -378,6 +400,7 @@ _In progress_
 Contributor Log
 
 For future implementation:
--Sort the quests in the future by highest enemy level, make the categories the level range (i.e. 100-200, 201-300), format them h3
+-Sort the quests in the future by highest enemy level, make the categories the level range (i.e. 100-200, 201-300), format them h1, change quest titles to h2 or h3, depending on what looks better
+-If needed, some quests can have a tips section to help "cheese" the quest
 
 -->

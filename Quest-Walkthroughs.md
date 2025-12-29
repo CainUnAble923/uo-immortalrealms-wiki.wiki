@@ -150,6 +150,9 @@ In-Progress
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
+
+
+
 # **Gastin the Crazed Farmer**
 `Highest enemy level:`
 
@@ -347,3 +350,12 @@ _In progress_
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
+
+<!--
+Contributor Log
+
+For future implementation:
+-Sort the quests in the future by highest enemy level, make the categories the level range (i.e. 100-200, 201-300), format them h3
+
+-->

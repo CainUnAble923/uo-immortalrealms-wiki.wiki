@@ -1,11 +1,35 @@
+<br/><br/>
 Below are the different quest walkthroughs that are currently in the Quest Hall (located in the misc. category in the moongate). It's encouraged to experience these quests for yourself using the hints in-game, however, you may get stuck, so direct information will be marked with a spoiler.
 
 Currently listed are quests that are around the outer walls of the hall (exceptions being the insane clown posse and the fishtank crafter). This page is currently ongoing with edits and contributions. Highest level markers are estimated from seeing the enemies in the quests, quests without enemies are listed as "N/A".
+<br/><br/>
+***
 
 # **Zoey the Virtues**
-`Highest enemy level:`
+<img width="212" height="123" alt="quest giver" src="https://github.com/user-attachments/assets/337c24cf-9529-40f8-a353-d991da27e7b0" />
 
-_In progress_
+`Highest enemy level: 1714`
+<br/>
+> "Hi there I have a task for you to help me with. Seems there is an ancient tiger on the loose who has stolen all the Virtues. I will need you to kill him and return them to me and I will reward you well. <br/><br/>
+> I hear this Ancient Tiger is somewhere around Hythloth"
+
+<br/><br/>
+This quest can be tedious. You have to find and kill the ancient tiger outside Hythloth, loot the 8 virtues, and turn in the quest. Luckily, you only need to kill the one enemy, but its level varies widely, and it's best to prepare for its highest level.
+
+<details><summary>**Spoiler**   Virtue Items Needed for the Quest   **Spoiler**</summary>
+<img width="85" height="65" alt="Honesty Item" src="https://github.com/user-attachments/assets/b7c6f5c1-12e8-41a7-b732-0c81fb03bf6f" />
+<img width="85" height="65" alt="Honor item" src="https://github.com/user-attachments/assets/20d1e22f-c5bc-4bc6-82bb-d541edbe0778" />
+<img width="85" height="65" alt="Humility item" src="https://github.com/user-attachments/assets/afc920cc-08d5-4f3a-a5b2-8f9fccd0af2f" />
+<img width="85" height="65" alt="Justice Item" src="https://github.com/user-attachments/assets/a7222f9e-da74-4735-ba6e-4962d56e52e0" />
+<img width="85" height="65" alt="Sacrifice item" src="https://github.com/user-attachments/assets/838d5990-5b85-453a-8a3e-a98afa86dd44" />
+<img width="85" height="65" alt="Valor item" src="https://github.com/user-attachments/assets/f6a40ad2-2ffd-413f-a8b8-7f70b0d2fb78" />
+<img width="85" height="65" alt="Spirituality Item" src="https://github.com/user-attachments/assets/5104116d-0590-42c4-a6c1-e3d62a8f107d" />
+<img width="85" height="65" alt="Compassion item" src="https://github.com/user-attachments/assets/1609a929-09e7-4fa2-8058-714fcb7d963b" />
+
+</details>
+
+
+***
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
@@ -34,8 +58,7 @@ _In progress_
 <img width="151" height="146" alt="Quest giver" src="https://github.com/user-attachments/assets/40a9b446-84fc-40b8-b43e-65153ed78156" />
 
 `Highest enemy level:~350`<br/>
-> _"Steff looks at you"_
-
+> _"Steff looks at you"_<br/><br/>
 >  _"I see you must like what i have on, indeed. If you wish to have a suit of this powerful armor you must do something in return. I require the ring of Jupiter and hydrogen atom. You can find the Jupiter guard that wields the ring on an island in malas with only one way in or out. The other creature that weild's the hydrogen atom may be found south east of umbra in a dark and gloomy forest. Bring me these items i require and I shall reward you with a piece of Jupiter Armor"_
 
 <br/><br/>
@@ -95,8 +118,7 @@ _In progress_
 # **Magicus the Master of the Magi**
 <img width="147" height="128" alt="Magi Quest giver" src="https://github.com/user-attachments/assets/4b24b321-738c-4ee3-b97b-db78bb7681cb" /><br/>
 `Highest enemy level: ~250`
-> "Master Of the Magis looks at you
-
+> "Master Of the Magis looks at you<br/><br/>
 > I see you must like what i have on, indeed. If you wish to have a suit of this magical power you must do something in return. I require the ore of the magi and the scroll of the magi. You can find the creature that wields the ore deep within the dungeon of Wisps. The other creature that wields the Magi's Scroll may be found deep within the clutches of Destard. Bring me these items I require and I shall reward you with a piece of the Magi's Great armor"
 
 <br/><br/>**The Magi Quest** (as it's sometimes referred to), is pretty simple, but can be tricky for new players, but is a good way to get good starting gear. 

@@ -53,17 +53,18 @@ Once you give the carrot to Uncle John, he will give you a book with additional 
 For Grandpa Tam's location, travel to Delucia, then go directly south, you'll see him in an open clearing just after the fenced-in farm <br/><br/>
 <img width="242" height="170" alt="Grandpa Tam" src="https://github.com/user-attachments/assets/542d217a-3281-44f9-bfb8-cedb9606c32f" /><br/><br/>
 
-You'll need to wait for a chicken to lay a golden egg, once one does, bring it to him, he will give you a piece of the heirloom and another clue book. **Pro tip: if there aren't eggs on the ground, kill all the chickens to have them respawn with eggs on the ground.**
+You'll need to wait for a chicken to lay a golden egg, once one does, bring it to him, he will give you a piece of the heirloom and another clue book. <!-- <br/><br/>**Pro tip: if there aren't eggs on the ground, kill all the chickens to have them respawn with eggs on the ground.** -->
 
 </details>
 
 ***
 <details><summary>**Spoiler**  Aunt June Location and Quest Step   **Spoiler**</summary><br/><br/>
+In progress
 </details>
 
 ***
 <details><summary>**Spoiler**  Arriana Quest Reward Gallery   **Spoiler**</summary><br/><br/>
-
+In progress
 </details>
 </details>
 

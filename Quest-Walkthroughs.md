@@ -1,3 +1,4 @@
+<!-- Image for the quest walkthroughs should go here --> 
 <br/><br/>
 Below are the different quest walkthroughs that are currently in the Quest Hall (located in the misc. category in the moongate). It's encouraged to experience these quests for yourself using the hints in-game, however, you may get stuck, so direct information will be marked with a spoiler.
 <br/><br/>
@@ -7,10 +8,212 @@ Added along-side the quest giver names are shorter versions of the quests for ea
 <br/><br/>
 
 ***
-<!-- # Monster level 0-200 -->
-<!-- # Monster level 0-200 -->
-<!-- # Monster level 0-200 -->
-# **Zoey the Virtues | (Virtues Quest)**
+# Monster level: 0-200 <!-- H1----------------------------------------------------------------------------------------------------------------- -->
+## * **Arriana Loveliss The Queen's Maiden | (Arriana Quest)**
+<img width="111" height="130" alt="Quest giver" src="https://github.com/user-attachments/assets/844f3523-9206-4d22-8661-88b90389e34d" />
+
+Highest enemy level: 80`<br/>
+
+> "Arriana opens the conversation with a legend about her lineage.<br/><br/>
+> I was once told by my mother that our family had possessed a heirloom of magical powers. Rumor has it, that when the age of Inquisitors was upon us, and all magic was being destroyed, that my family broke it down into parts and spread it amongst our relatives.<br/><br/>
+> But alas, I have no idea where the pieces have gone. My good traveler, will you help me re-unite the pieces so I may restore this heirloom once again? I know from Diary entries that the pieces were dispersed among three of our ancestors...<br/><br/>
+> Individually, these items are common and mean nothing. But if thou art honorable enough to bring the joined pieces to me, I shall restore it with the instructions left to me, and make you a duplicate for your troubles.<br/><br/>
+> To help you with this I will give you my jewelry box to rejoin the pieces, just double click on it with the pieces in your sack and they will join to become one.<br/><br/>
+> My uncle has a farm somewhere in...<br/><br/>
+> Hmmm, all I can remember is this phrase my mom told me.<br/><br/>
+> It's not where the sun dims but where the...<br/><br/>
+> Sorry I don't remember the rest of it, maybe you can figure it out for me<br/><br/>
+> Bring me back all the pieces and I will be forever in your debt."
+
+<br/><br/>
+For this quest, you will be given an "Ancient Jewlery Box" (pictured below). Your task is to find two pieces of the family heirloom, put them into the box, then give it back to the original quest giver.<br/><br/>
+<img width="182" height="130" alt="Ancient box" src="https://github.com/user-attachments/assets/69a573cb-6740-4bb5-9266-e53924bf047c" /><br/><br/>
+
+***
+<details><summary>Spoilers and Walkthrough</summary><br/><br/>
+<details><summary>**Spoiler**  Uncle John location and Quest Step   **Spoiler**</summary><br/><br/>
+Uncle John's location was difficult to find originally (didn't know where the farm was in moonglow), but after looking at the official Discord, I found the farm all the way south of Moonglow, past the royal zoo (Map below)<br/><br/>
+<img width="411" height="360" alt="Uncle john location" src="https://github.com/user-attachments/assets/45ab45aa-357c-4322-98f9-de51e25b1117" /><br/><br/>
+You will need to talk to Uncle John, then he will ask you to kill savage bunnies for a green carrot<br/><br/>
+<img width="266" height="165" alt="Uncle John" src="https://github.com/user-attachments/assets/062815e1-d92e-4147-9cfe-e00824d23af0" />
+<img width="265" height="107" alt="savage bunny" src="https://github.com/user-attachments/assets/334e5827-b773-4d4e-86b7-099124d5c9ed" />
+<img width="177" height="110" alt="Green Carrot item" src="https://github.com/user-attachments/assets/70842fb4-af25-47ab-8760-6a1e844567c7" />
+
+
+<br/><br/>
+Once you give the carrot to Uncle John, he will give you a book with additional clues to continue the quest, alongside one of the pieces (Arriana's Diamond) required for the quest.
+</details>
+
+***
+
+<details><summary>**Spoiler**  Grandpa Tam Location and Quest Step   **Spoiler**</summary><br/><br/>
+For Grandpa Tam's location, travel to Delucia, then go directly south, you'll see him in an open clearing just after the fenced-in farm <br/><br/>
+<img width="242" height="170" alt="Grandpa Tam" src="https://github.com/user-attachments/assets/542d217a-3281-44f9-bfb8-cedb9606c32f" /><br/><br/>
+
+You'll need to wait for a chicken to lay a golden egg, once one does, bring it to him, he will give you a piece of the heirloom and another clue book. **Pro tip: if there aren't eggs on the ground, kill all the chickens to have them respawn with eggs on the ground.**
+
+</details>
+
+***
+<details><summary>**Spoiler**  Aunt June Location and Quest Step   **Spoiler**</summary><br/><br/>
+</details>
+
+***
+<details><summary>**Spoiler**  Arriana Quest Reward Gallery   **Spoiler**</summary><br/><br/>
+
+</details>
+</details>
+
+***
+<br/><br/>
+
+Once you have combined all of the items given to you by the different quest npcs, you will need to return to Arriana and drop the item onto her character, this will complete the quest and give you your reward!
+<br/>
+
+***
+<br/><br/>
+ <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
+
+
+
+
+
+# Monster level: 201-500 <!-- H1----------------------------------------------------------------------------------------------------------------- -->
+
+## * **Magicus the Master of the Magi | (Magi Quest)**
+<img width="147" height="128" alt="Magi Quest giver" src="https://github.com/user-attachments/assets/4b24b321-738c-4ee3-b97b-db78bb7681cb" /><br/>
+`Highest enemy level: ~250`
+> "Master Of the Magis looks at you<br/><br/>
+> I see you must like what i have on, indeed. If you wish to have a suit of this magical power you must do something in return. I require the ore of the magi and the scroll of the magi. You can find the creature that wields the ore deep within the dungeon of Wisps. The other creature that wields the Magi's Scroll may be found deep within the clutches of Destard. Bring me these items I require and I shall reward you with a piece of the Magi's Great armor"
+
+<br/><br/>**The Magi Quest** (as it's sometimes referred to), is pretty simple, but can be tricky for new players, but is a good way to get good starting gear. 
+
+There are two items you need to return to the quest giver, the Magi Scroll, and the Magi Ore, both of which are drops from monsters (Similar to the Jupiter Quest), you only need to have both items in your inventory, just drop one item onto the npc.
+
+<br/>
+<img width="63" height="57" alt="Magi Ore" src="https://github.com/user-attachments/assets/8c28c919-84c9-45c4-8537-63505e59a3b9" />
+<img width="63" height="57" alt="Magi Scroll" src="https://github.com/user-attachments/assets/64224d79-c5d9-455a-a3ed-c10833236501" /><br/>
+>Magi Ore and Magi Scroll In-game sprites<
+<br/>
+<br/>
+
+***
+<details><summary>Spoilers and Walkthrough</summary><br/><br/>
+<details><summary>**Spoiler**   Magi Dragon w/ location   **Spoiler**</summary>
+<br\>
+<img width="386" height="217" alt="Magi Dragon" src="https://github.com/user-attachments/assets/b5df47f8-2de4-4513-960a-b6a0779fe317" />
+
+The Magi Dragon shares the same room as the Ancient Wyrms in Destard, go **east** past the giant serpents, north towards the stairs guarded by a drake and wyrm, then immediately down the next set of stairs. The Magi Dragon will be north in its own area.
+
+</details>
+
+***
+<details><summary>**Spoiler**   Magi Ore Elemental w/ location   **Spoiler**</summary>
+<br/>
+<img width="252" height="187" alt="Magi Elemental" src="https://github.com/user-attachments/assets/80fb9820-4a47-4f34-84bd-683fff1bfe57" />
+
+The Elemental of the Magi can be a little tricky, but located at the bottom of the Wisp dungeon (Iishenar Dungeons), the easiest path is to keep going north through the dungeon, go down to the basement (It'll be the teleporter room, you can just use teleport (magery spell) to skip through the room)
+
+<br/>
+You'll end up in a room that has two teleporters in the far corners, you don't need to go through those, there will be a fake wall that you need to double click (The img below has the wall marked with a red circle).
+
+<br/><img width="758" height="490" alt="wall to access magi ore" src="https://github.com/user-attachments/assets/cb3f70f4-69ed-43ca-a110-59d4828cbbe9" />
+<br/>
+After entering the teleporter, it will take you to a smaller room, use the portal on the north far end.
+</details>
+</details>
+
+***
+<br/><br/>
+Once you have both the Magi ore and the Magi scroll, head back to the quest giver npc and drop one of the items on them, you will receive a random piece of the magi armor/weapon.
+<br/><br/>
+
+Below is a gallery of the rewards<br/>
+<details><summary>**Spoiler**   Magi Quest Rewards   **Spoiler**</summary><br/>
+          In-Progress
+</details>
+
+***
+
+<br/><br/><br/>
+<!-- --------------------------End of Walkthrough Section--------------------------------------------------------------=========================== -->
+
+
+
+## * **Lady Steff Jupiter Warrior | (Jupiter Quest)**
+<img width="151" height="146" alt="Quest giver" src="https://github.com/user-attachments/assets/40a9b446-84fc-40b8-b43e-65153ed78156" />
+
+`Highest enemy level:~350`<br/>
+> _"Steff looks at you"_<br/><br/>
+>  _"I see you must like what i have on, indeed. If you wish to have a suit of this powerful armor you must do something in return. I require the ring of Jupiter and hydrogen atom. You can find the Jupiter guard that wields the ring on an island in malas with only one way in or out. The other creature that weild's the hydrogen atom may be found south east of umbra in a dark and gloomy forest. Bring me these items i require and I shall reward you with a piece of Jupiter Armor"_
+
+<br/><br/>
+
+For the Jupiter Quest, you need to obtain two items: Hydrogen element, and the Ring of Jupiter (pictured below).
+
+
+<br/>
+<img width="38" height="29" alt="ring of jupiter" src="https://github.com/user-attachments/assets/fe553f0f-0331-411e-8d17-9b310361da3b" />
+<img width="38" height="29" alt="hydrogen" src="https://github.com/user-attachments/assets/f94565ca-5358-4fbd-9004-9c28e941f373" /><br/>
+>The Ring of Jupiter and Hydrogen Element<
+
+For both items, you can get 1-2 drops from the monsters, and in each monster area, there are multiple monsters. <br/>
+
+***
+
+<details><summary>Spoilers and Walkthrough</summary><br/><br/>
+<details><summary>**Spoiler**   Hydrogen Elemental w/ location   **Spoiler**</summary>
+<br\>
+<img width="273" height="212" alt="Hydrogen Elemental" src="https://github.com/user-attachments/assets/b7b0a8ab-28af-4c49-9ab5-e6796e1995d6" />
+<img width="273" height="212" alt="Hydrogen elemental location" src="https://github.com/user-attachments/assets/1ee2f415-0877-44bc-bc9d-03d1195c68e7" />
+<br/>
+The hydrogen elemental is the easier monster of the two needed for this quest. You can find a few of them located east of Umbra, right after the bridge in a dark forest.
+</details>
+
+***
+<details><summary>**Spoiler**   Guard of Jupiter w/ location   **Spoiler**</summary>
+<br\>
+<img width="273" height="212" alt="guard of jupiter" src="https://github.com/user-attachments/assets/1e8f233c-648c-41c4-850e-832de538b2cd" />
+<br/>
+The Guard of Jupiter monster is located right as you teleport to Labrinth, Malas. 
+</details>
+</details>
+
+***
+<br/><br/>
+Since this quest only requires two items --two monsters killed, it can be pretty quick, which is good because unless you are running a gargoyle character, you may need to do this quest a few times (per player reports/my own experience, it's very common to get a gargoyle only piece). 
+<br/><br/>
+Below are the rewards from this quest:<br/>
+
+***
+<details><summary>**Spoiler**   Jupiter Quest Reward Gallery  **Spoiler**</summary>
+<br\>
+In progress
+</details>
+
+***
+<br/><br/>
+ <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
+
+
+
+
+
+
+
+
+# Monster level: 501-800 <!-- H1----------------------------------------------------------------------------------------------------------------- -->
+
+
+
+
+
+# Monster level: 801-1000+ <!-- H1----------------------------------------------------------------------------------------------------------------- -->
+
+
+## **Zoey the Virtues | (Virtues Quest)**
 <img width="212" height="123" alt="quest giver" src="https://github.com/user-attachments/assets/337c24cf-9529-40f8-a353-d991da27e7b0" />
 
 `Highest enemy level: 1835`
@@ -23,6 +226,7 @@ This quest can be tedious.<br/> You have to find and kill the ancient tiger outs
 
 ***
 
+<details><summary>Spoilers and Walkthrough</summary><br/><br/>
 <details><summary>**Spoiler**   Ancient Tiger w/ Location   **Spoiler**</summary><br/><br/>
 <img width="307" height="118" alt="ancient tiger" src="https://github.com/user-attachments/assets/fb334644-9862-4336-941b-4506ececed7a" /><br/><br/>
 As soon as you teleport to Hythloth, go immediately west along the mountain, don't go into the dungeon. You will see a cave entrance on the mountain, the tiger's nameplate may also show up as well.<br/><br/>
@@ -46,8 +250,10 @@ These are the virtue tile items that are needed, you need all 8 to turn in the q
 <img width="163" height="127" alt="full virtues box" src="https://github.com/user-attachments/assets/287a1c9f-7cea-45d3-913f-49ef615b5271" /><br/><br/>
 The bag on the left is what you are given at the beginning of the quest -as soon as you talk to the NPC. The right bag is when it's full of all 8 different virtues.
 </details>
+</details>
 
 ***
+<br/><br/>
 <details><summary>**Spoiler**  Virtues Reward Gallery   **Spoiler**</summary><br/><br/>
 <img width="271" height="617" alt="tiger robe reward" src="https://github.com/user-attachments/assets/dc2c07d2-6f38-4944-9947-fe1f4ad9e1fb" />
 <img width="140" height="70" alt="tiger eggs" src="https://github.com/user-attachments/assets/1c5c8d65-a344-4236-9ccf-46d18c02d1d9" />
@@ -61,62 +267,9 @@ Left is the robe you'd be doing the quest for, on display in front of the quest 
 <br/><br/>
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Arriana Loveliss The Queen's Maiden | (Arriana Quest)**
-<img width="111" height="130" alt="Quest giver" src="https://github.com/user-attachments/assets/844f3523-9206-4d22-8661-88b90389e34d" />
 
-`Highest enemy level: 80`<br/>
+# Monster level: N/A <!-- H1------------------------------------------------------------------------------------------------------------------------ -->
 
-> "Arriana opens the conversation with a legend about her lineage.<br/><br/>
-> I was once told by my mother that our family had possessed a heirloom of magical powers. Rumor has it, that when the age of Inquisitors was upon us, and all magic was being destroyed, that my family broke it down into parts and spread it amongst our relatives.<br/><br/>
-> But alas, I have no idea where the pieces have gone. My good traveler, will you help me re-unite the pieces so I may restore this heirloom once again? I know from Diary entries that the pieces were dispersed among three of our ancestors...<br/><br/>
-> Individually, these items are common and mean nothing. But if thou art honorable enough to bring the joined pieces to me, I shall restore it with the instructions left to me, and make you a duplicate for your troubles.<br/><br/>
-> To help you with this I will give you my jewelry box to rejoin the pieces, just double click on it with the pieces in your sack and they will join to become one.<br/><br/>
-> My uncle has a farm somewhere in...<br/><br/>
-> Hmmm, all I can remember is this phrase my mom told me.<br/><br/>
-> It's not where the sun dims but where the...<br/><br/>
-> Sorry I don't remember the rest of it, maybe you can figure it out for me<br/><br/>
-> Bring me back all the pieces and I will be forever in your debt."
-
-<br/><br/>
-For this quest, you will be given an "Ancient Jewlery Box" (pictured below). Your task is to find two pieces of the family heirloom, put them into the box, then give it back to the original quest giver.<br/><br/>
-<img width="182" height="130" alt="Ancient box" src="https://github.com/user-attachments/assets/69a573cb-6740-4bb5-9266-e53924bf047c" /><br/><br/>
-
-***
-
-<details><summary>**Spoiler**  Uncle John location and Quest Step   **Spoiler**</summary><br/><br/>
-Uncle John's location was difficult to find originally (didn't know where the farm was in moonglow), but after looking at the official Discord, I found the farm all the way south of Moonglow, past the royal zoo (Map below)<br/><br/>
-<img width="411" height="360" alt="Uncle john location" src="https://github.com/user-attachments/assets/45ab45aa-357c-4322-98f9-de51e25b1117" /><br/><br/>
-You will need to talk to Uncle John, then he will ask you to kill savage bunnies for a green carrot<br/><br/>
-<img width="266" height="165" alt="Uncle John" src="https://github.com/user-attachments/assets/062815e1-d92e-4147-9cfe-e00824d23af0" />
-<img width="265" height="107" alt="savage bunny" src="https://github.com/user-attachments/assets/334e5827-b773-4d4e-86b7-099124d5c9ed" />
-
-
-<br/><br/>
-Once you give the carrot to Uncle John, he will give you a book with additional clues to continue the quest, alongside one of the pieces required for the quest.
-</details>
-
-***
-
-<details><summary>**Spoiler**  Grandpa Tam Location and Quest Step   **Spoiler**</summary><br/><br/>
-
-</details>
-
-***
-<details><summary>**Spoiler**  Aunt June Location and Quest Step   **Spoiler**</summary><br/><br/>
-
-</details>
-
-***
-<details><summary>**Spoiler**  Arriana Quest Reward Gallery   **Spoiler**</summary><br/><br/>
-
-</details>
-
-***
-<br/>
-
-Once you have combined all of the items given to you by the different quest npcs, you will need to return to Arriana and drop the item onto her character, this will complete the quest and give you your reward!
-
- <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 # **Wyrm Soul Quest Stone | (Wyrm Soul Quest)**
 `Highest enemy level:`
@@ -132,58 +285,6 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Lady Steff Jupiter Warrior | (Jupiter Quest)**
-<img width="151" height="146" alt="Quest giver" src="https://github.com/user-attachments/assets/40a9b446-84fc-40b8-b43e-65153ed78156" />
-
-`Highest enemy level:~350`<br/>
-> _"Steff looks at you"_<br/><br/>
->  _"I see you must like what i have on, indeed. If you wish to have a suit of this powerful armor you must do something in return. I require the ring of Jupiter and hydrogen atom. You can find the Jupiter guard that wields the ring on an island in malas with only one way in or out. The other creature that weild's the hydrogen atom may be found south east of umbra in a dark and gloomy forest. Bring me these items i require and I shall reward you with a piece of Jupiter Armor"_
-
-<br/><br/>
-
-For the Jupiter Quest, you need to obtain two items: Hydrogen element, and the Ring of Jupiter (pictured below).
-
-
-<br/>
-<img width="38" height="29" alt="ring of jupiter" src="https://github.com/user-attachments/assets/fe553f0f-0331-411e-8d17-9b310361da3b" />
-<img width="38" height="29" alt="hydrogen" src="https://github.com/user-attachments/assets/f94565ca-5358-4fbd-9004-9c28e941f373" /><br/>
->The Ring of Jupiter and Hydrogen Element<
-
-For both items, you can get 1-2 drops from the monsters, and in each monster area, there are multiple monsters. <br/>
-
-***
-<details><summary>**Spoiler**   Hydrogen Elemental w/ location   **Spoiler**</summary>
-<br\>
-<img width="273" height="212" alt="Hydrogen Elemental" src="https://github.com/user-attachments/assets/b7b0a8ab-28af-4c49-9ab5-e6796e1995d6" />
-<img width="273" height="212" alt="Hydrogen elemental location" src="https://github.com/user-attachments/assets/1ee2f415-0877-44bc-bc9d-03d1195c68e7" />
-<br/>
-The hydrogen elemental is the easier monster of the two needed for this quest. You can find a few of them located east of Umbra, right after the bridge in a dark forest.
-</details>
-
-***
-<details><summary>**Spoiler**   Guard of Jupiter w/ location   **Spoiler**</summary>
-<br\>
-<img width="273" height="212" alt="guard of jupiter" src="https://github.com/user-attachments/assets/1e8f233c-648c-41c4-850e-832de538b2cd" />
-<br/>
-The Guard of Jupiter monster is located right as you teleport to Labrinth, Malas. 
-</details>
-
-***
-
-Since this quest only requires two items --two monsters killed, it can be pretty quick, which is good because unless you are running a gargoyle character, you may need to do this quest a few times (per player reports/my own experience, it's very common to get a gargoyle only piece). 
-<br/><br/>
-Below are the rewards from this quest:<br/>
-
-***
-<details><summary>**Spoiler**   Jupiter Quest Reward Gallery  **Spoiler**</summary>
-<br\>
-In progress
-</details>
-
-***
-<br/><br/>
- <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
-
 # **Zelda Princess of Hyrule | (Zelda Quest)**
 `Highest enemy level:`
 
@@ -193,65 +294,6 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Magicus the Master of the Magi | (Magi Quest)**
-<img width="147" height="128" alt="Magi Quest giver" src="https://github.com/user-attachments/assets/4b24b321-738c-4ee3-b97b-db78bb7681cb" /><br/>
-`Highest enemy level: ~250`
-> "Master Of the Magis looks at you<br/><br/>
-> I see you must like what i have on, indeed. If you wish to have a suit of this magical power you must do something in return. I require the ore of the magi and the scroll of the magi. You can find the creature that wields the ore deep within the dungeon of Wisps. The other creature that wields the Magi's Scroll may be found deep within the clutches of Destard. Bring me these items I require and I shall reward you with a piece of the Magi's Great armor"
-
-<br/><br/>**The Magi Quest** (as it's sometimes referred to), is pretty simple, but can be tricky for new players, but is a good way to get good starting gear. 
-
-There are two items you need to return to the quest giver, the Magi Scroll, and the Magi Ore, both of which are drops from monsters (Similar to the Jupiter Quest), you only need to have both items in your inventory, just drop one item onto the npc.
-
-<br/>
-<img width="63" height="57" alt="Magi Ore" src="https://github.com/user-attachments/assets/8c28c919-84c9-45c4-8537-63505e59a3b9" />
-<img width="63" height="57" alt="Magi Scroll" src="https://github.com/user-attachments/assets/64224d79-c5d9-455a-a3ed-c10833236501" /><br/>
->Magi Ore and Magi Scroll In-game sprites<
-<br/>
-<br/>
-
-***
-<details><summary>**Spoiler**   Magi Dragon w/ location   **Spoiler**</summary>
-<br\>
-<img width="386" height="217" alt="Magi Dragon" src="https://github.com/user-attachments/assets/b5df47f8-2de4-4513-960a-b6a0779fe317" />
-
-The Magi Dragon shares the same room as the Ancient Wyrms in Destard, go **east** past the giant serpents, north towards the stairs guarded by a drake and wyrm, then immediately down the next set of stairs. The Magi Dragon will be north in its own area.
-
-</details>
-
-***
-<details><summary>**Spoiler**   Magi Ore Elemental w/ location   **Spoiler**</summary>
-<br/>
-<img width="252" height="187" alt="Magi Elemental" src="https://github.com/user-attachments/assets/80fb9820-4a47-4f34-84bd-683fff1bfe57" />
-
-The Elemental of the Magi can be a little tricky, but located at the bottom of the Wisp dungeon (Iishenar Dungeons), the easiest path is to keep going north through the dungeon, go down to the basement (It'll be the teleporter room, you can just use teleport (magery spell) to skip through the room)
-
-<br/>
-You'll end up in a room that has two teleporters in the far corners, you don't need to go through those, there will be a fake wall that you need to double click (The img below has the wall marked with a red circle).
-
-<br/><img width="758" height="490" alt="wall to access magi ore" src="https://github.com/user-attachments/assets/cb3f70f4-69ed-43ca-a110-59d4828cbbe9" />
-<br/>
-After entering the teleporter, it will take you to a smaller room, use the portal on the north far end.
-</details>
-
-***
-
-Once you have both the Magi ore and the Magi scroll, head back to the quest giver npc and drop one of the items on them, you will receive a random piece of the magi armor/weapon.
-<br/>
-<br/>
-Below is a gallery of the rewards<br/>
-<details><summary>**Spoiler**   Magi Quest Rewards   **Spoiler**</summary><br/>
-In-Progress
-
-</details>
-
-***
-
- <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
-
-
-
-
 
 # **Gastin the Crazed Farmer | (Crazy Farmer Quest)**
 `Highest enemy level:`
@@ -260,12 +302,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # **Halleg The Old Fool & Sir Kenshin the Nobelman | (Gwenno Quest)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # **Ken the Gibberling Hunter | (Gibberling Hunter Quest)**
 `Highest enemy level:`
@@ -274,12 +318,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # **Therasa The Miner's Wife | (Miner's Wife Quest)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # **Jones the Farmer | (Farmer Jones Quest)**
 `Highest enemy level:`
@@ -288,12 +334,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # Knoland the Royal Alchemist | (Royal Alchemist Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Hokage Tsunade | (Hokage Quest)
 `Highest enemy level:`
@@ -302,12 +350,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # Lord Nyte Hawk Corpse Nyte Armor Crafter | (Nyte Armor Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Ancient Titan | (Titan Quest)
 `Highest enemy level:`
@@ -316,12 +366,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # Feron the Worried Smithy | (Worried Smithy Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Sates the Mind Reader | (Mind Reader Quest)
 `Highest enemy level:`
@@ -330,12 +382,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # Lord Onyx Crafter of the Abyss | (Abyssal Crafter Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Nanako The Queen of Snow Lady | (Snow lady Quest)
 `Highest enemy level:`
@@ -344,12 +398,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # Gandalf | (Gandalf Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Tony the Horse Rider | (Horse Rider Quest)
 `Highest enemy level:`
@@ -358,12 +414,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # Vladamir Collector of Uniques | (Vladamir Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Bella the Farmer
 `Highest enemy level:`
@@ -372,12 +430,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # Sprite the Pet Shop Owner | (Pet Shop Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Deaths Reaper *Master of Death* | (Deaths Reaper Quest)
 `Highest enemy level:`
@@ -386,12 +446,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # Sergio Redegalli The Master Glassblower | (Master Glassblower Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Handy the Artist | (Handy the Artist Quest)
 `Highest enemy level:`
@@ -400,12 +462,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # Larry the Swift | (Swift Quest)
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # John Aubrey An Old Archeologist | (Archeologist Quest)
 `Highest enemy level:`
@@ -414,12 +478,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # GreyHawk
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Ethan *the Fishtank Crafter | (Fishtank Quest)*
 `Highest enemy level:`<br/><br/>
@@ -437,12 +503,14 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
 # ViolentJ of the Insane Clown Posse
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
 
 # Shaggy of the Insane Clown Posse
 `Highest enemy level:`
@@ -452,11 +520,15 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
+
 <!--
 Contributor Log
 
 For future implementation:
--Sort the quests in the future by highest enemy level, make the categories the level range (i.e. 100-200, 201-300), format them h1, change quest titles to h2 or h3, depending on what looks better
+-Sort the quests in the future by highest enemy level, make the categories the level range (i.e. 100-200, 201-300), format them h1, change quest titles to h2
 -If needed, some quests can have a tips section to help "cheese" the quest
+-Some custom quests aren't in the quest hall, I'll seek them out and do them to input their information after the quest hall quests.
+-For quests with RNG drops, find probabilities (Prob ask Doom) to add to the section
 
+-Once all the quest info is filled out (at least the quest hall quests), redo formatting for visual clarity
 -->

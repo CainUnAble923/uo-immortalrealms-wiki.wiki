@@ -7,6 +7,9 @@ Added along-side the quest giver names are shorter versions of the quests for ea
 <br/><br/>
 
 ***
+<!-- # Monster level 0-200 -->
+<!-- # Monster level 0-200 -->
+<!-- # Monster level 0-200 -->
 # **Zoey the Virtues | (Virtues Quest)**
 <img width="212" height="123" alt="quest giver" src="https://github.com/user-attachments/assets/337c24cf-9529-40f8-a353-d991da27e7b0" />
 

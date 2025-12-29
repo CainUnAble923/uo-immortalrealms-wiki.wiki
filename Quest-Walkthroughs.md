@@ -1,5 +1,6 @@
 <!-- Image for the quest walkthroughs should go here --> 
-<br/><br/>
+# Quest Hall (Walkthroughs and Quest Information)
+<br/>
 Below are the different quest walkthroughs that are currently in the Quest Hall (located in the misc. category in the moongate). It's encouraged to experience these quests for yourself using the hints in-game, however, you may get stuck, so direct information will be marked with a spoiler.
 <br/><br/>
 Currently listed are quests that are around the outer walls of the hall (exceptions being the insane clown posse and the fishtank crafter). This page is currently ongoing with edits and contributions. Highest level markers are estimated from seeing the enemies in the quests, quests without enemies are listed as "N/A".
@@ -8,6 +9,8 @@ Added along-side the quest giver names are shorter versions of the quests for ea
 <br/><br/>
 
 ***
+<br/><br/><br/><br/>
+# Quests <br/><br/>
 ## Monster level: 0-200 <!-- H1----------------------------------------------------------------------------------------------------------------- -->
 ### * **Arriana Loveliss The Queen's Maiden | (Arriana Quest)**
 <img width="111" height="130" alt="Quest giver" src="https://github.com/user-attachments/assets/844f3523-9206-4d22-8661-88b90389e34d" />
@@ -523,6 +526,7 @@ _In progress_
 
 
 <br/><br/><br/><br/><br/>
+# Page Documentation<br/><br/>
 ## Design Philosophy
 
 The Quest Hall supports Immortal Realms core design goals:

@@ -31,10 +31,55 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 # **Lady Steff Jupiter Warrior**
-`Highest enemy level:`
+<img width="151" height="146" alt="Quest giver" src="https://github.com/user-attachments/assets/40a9b446-84fc-40b8-b43e-65153ed78156" />
 
-_In progress_
+`Highest enemy level:~350`<br/>
+> _"Steff looks at you"_
 
+>  _"I see you must like what i have on, indeed. If you wish to have a suit of this powerful armor you must do something in return. I require the ring of Jupiter and hydrogen atom. You can find the Jupiter guard that wields the ring on an island in malas with only one way in or out. The other creature that weild's the hydrogen atom may be found south east of umbra in a dark and gloomy forest. Bring me these items i require and I shall reward you with a piece of Jupiter Armor"_
+
+<br/><br/>
+
+For the Jupiter Quest, you need to obtain two items: Hydrogen element, and the Ring of Jupiter (pictured below).
+
+
+<br/>
+<img width="38" height="29" alt="ring of jupiter" src="https://github.com/user-attachments/assets/fe553f0f-0331-411e-8d17-9b310361da3b" />
+<img width="38" height="29" alt="hydrogen" src="https://github.com/user-attachments/assets/f94565ca-5358-4fbd-9004-9c28e941f373" /><br/>
+>The Ring of Jupiter and Hydrogen Element<
+
+For both items, you can get 1-2 drops from the monsters, and in each monster area, there are multiple monsters. <br/>
+
+***
+<details><summary>**Spoiler**   Hydrogen Elemental w/ location   **Spoiler**</summary>
+<br\>
+<img width="273" height="212" alt="Hydrogen Elemental" src="https://github.com/user-attachments/assets/b7b0a8ab-28af-4c49-9ab5-e6796e1995d6" />
+<img width="273" height="212" alt="Hydrogen elemental location" src="https://github.com/user-attachments/assets/1ee2f415-0877-44bc-bc9d-03d1195c68e7" />
+<br/>
+The hydrogen elemental is the easier monster of the two needed for this quest. You can find a few of them located east of Umbra, right after the bridge in a dark forest.
+</details>
+
+***
+<details><summary>**Spoiler**   Guard of Jupiter w/ location   **Spoiler**</summary>
+<br\>
+<img width="273" height="212" alt="guard of jupiter" src="https://github.com/user-attachments/assets/1e8f233c-648c-41c4-850e-832de538b2cd" />
+<br/>
+The Guard of Jupiter monster is located right as you teleport to Labrinth, Malas. 
+</details>
+
+***
+
+Since this quest only requires two items --two monsters killed, it can be pretty quick, which is good because unless you are running a gargoyle character, you may need to do this quest a few times (per player reports/my own experience, it's very common to get a gargoyle only piece). 
+
+Below are the rewards from this quest:<br/>
+
+***
+<details><summary>**Spoiler**   Jupiter Quest Reward Gallery  **Spoiler**</summary>
+<br\>
+In progress
+</details>
+
+***
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 # **Zelda Princess of Hyrule**
@@ -42,13 +87,18 @@ _In progress_
 
 _In progress_
 
+***
+
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 # **Magicus the Master of the Magi**
-<br/><img width="147" height="128" alt="Magi Quest giver" src="https://github.com/user-attachments/assets/4b24b321-738c-4ee3-b97b-db78bb7681cb" /><br/>
-`Highest enemy level: ~250`<br/>
+<img width="147" height="128" alt="Magi Quest giver" src="https://github.com/user-attachments/assets/4b24b321-738c-4ee3-b97b-db78bb7681cb" /><br/>
+`Highest enemy level: ~250`
+> "Master Of the Magis looks at you
 
-**The Magi Quest** (as it's sometimes referred to), is pretty simple, but can be tricky for new players, but is a good way to get good starting gear. 
+> I see you must like what i have on, indeed. If you wish to have a suit of this magical power you must do something in return. I require the ore of the magi and the scroll of the magi. You can find the creature that wields the ore deep within the dungeon of Wisps. The other creature that wields the Magi's Scroll may be found deep within the clutches of Destard. Bring me these items I require and I shall reward you with a piece of the Magi's Great armor"
+
+<br/><br/>**The Magi Quest** (as it's sometimes referred to), is pretty simple, but can be tricky for new players, but is a good way to get good starting gear. 
 
 There are two items you need to return to the quest giver, the Magi Scroll, and the Magi Ore, both of which are drops from monsters (Similar to the Jupiter Quest), you only need to have both items in your inventory, just drop one item onto the npc.
 
@@ -83,6 +133,7 @@ You'll end up in a room that has two teleporters in the far corners, you don't n
 After entering the teleporter, it will take you to a smaller room, use the portal on the north far end.
 </details>
 
+***
 
 Once you have both the Magi ore and the Magi scroll, head back to the quest giver npc and drop one of the items on them, you will receive a random piece of the magi armor/weapon.
 <br/>

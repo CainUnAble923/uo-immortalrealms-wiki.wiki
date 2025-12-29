@@ -271,21 +271,21 @@ Left is the robe you'd be doing the quest for, on display in front of the quest 
 # Monster level: N/A <!-- H1------------------------------------------------------------------------------------------------------------------------ -->
 
 
-# **Wyrm Soul Quest Stone | (Wyrm Soul Quest)**
+## * **Wyrm Soul Quest Stone | (Wyrm Soul Quest)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Mike the Teller of Diablo | (Teller of Diablo)**
+## * **Mike the Teller of Diablo | (Teller of Diablo)**
 `Highest enemy level:`
 
 _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
-# **Zelda Princess of Hyrule | (Zelda Quest)**
+## * **Zelda Princess of Hyrule | (Zelda Quest)**
 `Highest enemy level:`
 
 _In progress_
@@ -295,7 +295,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# **Gastin the Crazed Farmer | (Crazy Farmer Quest)**
+## * **Gastin the Crazed Farmer | (Crazy Farmer Quest)**
 `Highest enemy level:`
 
 _In progress_
@@ -303,7 +303,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# **Halleg The Old Fool & Sir Kenshin the Nobelman | (Gwenno Quest)**
+## * **Halleg The Old Fool & Sir Kenshin the Nobelman | (Gwenno Quest)**
 `Highest enemy level:`
 
 _In progress_
@@ -311,7 +311,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# **Ken the Gibberling Hunter | (Gibberling Hunter Quest)**
+## * **Ken the Gibberling Hunter | (Gibberling Hunter Quest)**
 `Highest enemy level:`
 
 _In progress_
@@ -319,7 +319,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# **Therasa The Miner's Wife | (Miner's Wife Quest)**
+## * **Therasa The Miner's Wife | (Miner's Wife Quest)**
 `Highest enemy level:`
 
 _In progress_
@@ -327,7 +327,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# **Jones the Farmer | (Farmer Jones Quest)**
+## * **Jones the Farmer | (Farmer Jones Quest)**
 `Highest enemy level:`
 
 _In progress_
@@ -335,7 +335,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Knoland the Royal Alchemist | (Royal Alchemist Quest)
+## * Knoland the Royal Alchemist | (Royal Alchemist Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -343,7 +343,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Hokage Tsunade | (Hokage Quest)
+## * Hokage Tsunade | (Hokage Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -351,7 +351,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Lord Nyte Hawk Corpse Nyte Armor Crafter | (Nyte Armor Quest)
+## * Lord Nyte Hawk Corpse Nyte Armor Crafter | (Nyte Armor Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -359,7 +359,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Ancient Titan | (Titan Quest)
+## * Ancient Titan | (Titan Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -367,7 +367,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Feron the Worried Smithy | (Worried Smithy Quest)
+## * Feron the Worried Smithy | (Worried Smithy Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -375,7 +375,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Sates the Mind Reader | (Mind Reader Quest)
+## * Sates the Mind Reader | (Mind Reader Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -383,7 +383,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Lord Onyx Crafter of the Abyss | (Abyssal Crafter Quest)
+## * Lord Onyx Crafter of the Abyss | (Abyssal Crafter Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -391,7 +391,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Nanako The Queen of Snow Lady | (Snow lady Quest)
+## * Nanako The Queen of Snow Lady | (Snow lady Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -399,7 +399,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Gandalf | (Gandalf Quest)
+## * Gandalf | (Gandalf Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -407,7 +407,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Tony the Horse Rider | (Horse Rider Quest)
+## * Tony the Horse Rider | (Horse Rider Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -415,7 +415,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Vladamir Collector of Uniques | (Vladamir Quest)
+## * Vladamir Collector of Uniques | (Vladamir Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -423,7 +423,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Bella the Farmer
+## * Bella the Farmer
 `Highest enemy level:`
 
 _In progress_
@@ -431,7 +431,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Sprite the Pet Shop Owner | (Pet Shop Quest)
+## * Sprite the Pet Shop Owner | (Pet Shop Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -439,7 +439,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Deaths Reaper *Master of Death* | (Deaths Reaper Quest)
+## * Deaths Reaper *Master of Death* | (Deaths Reaper Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -447,7 +447,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Sergio Redegalli The Master Glassblower | (Master Glassblower Quest)
+## * Sergio Redegalli The Master Glassblower | (Master Glassblower Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -455,7 +455,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Handy the Artist | (Handy the Artist Quest)
+## * Handy the Artist | (Handy the Artist Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -463,7 +463,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Larry the Swift | (Swift Quest)
+## * Larry the Swift | (Swift Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -471,7 +471,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# John Aubrey An Old Archeologist | (Archeologist Quest)
+## * John Aubrey An Old Archeologist | (Archeologist Quest)
 `Highest enemy level:`
 
 _In progress_
@@ -479,7 +479,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# GreyHawk
+## * GreyHawk
 `Highest enemy level:`
 
 _In progress_
@@ -487,7 +487,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Ethan *the Fishtank Crafter | (Fishtank Quest)*
+## * Ethan *the Fishtank Crafter | (Fishtank Quest)*
 `Highest enemy level:`<br/><br/>
 <img width="231" height="172" alt="Fishtank quest giver" src="https://github.com/user-attachments/assets/0682be4c-5cfd-46c6-be4b-d1767c9ecd2e" /><br/>
 
@@ -504,7 +504,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# ViolentJ of the Insane Clown Posse
+## * ViolentJ of the Insane Clown Posse
 `Highest enemy level:`
 
 _In progress_
@@ -512,7 +512,7 @@ _In progress_
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
-# Shaggy of the Insane Clown Posse
+## * Shaggy of the Insane Clown Posse
 `Highest enemy level:`
 
 _In progress_

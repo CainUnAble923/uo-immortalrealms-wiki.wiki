@@ -7,7 +7,7 @@ Currently listed are quests that are around the outer walls of the hall (excepti
 # **Zoey the Virtues**
 <img width="212" height="123" alt="quest giver" src="https://github.com/user-attachments/assets/337c24cf-9529-40f8-a353-d991da27e7b0" />
 
-`Highest enemy level: 1714`
+`Highest enemy level: 1835`
 <br/>
 > "Hi there I have a task for you to help me with. Seems there is an ancient tiger on the loose who has stolen all the Virtues. I will need you to kill him and return them to me and I will reward you well. <br/><br/>
 > I hear this Ancient Tiger is somewhere around Hythloth"

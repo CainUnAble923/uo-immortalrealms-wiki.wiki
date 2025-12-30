@@ -294,7 +294,6 @@ _In progress_
 
 _In progress_
 
-***
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
@@ -356,7 +355,10 @@ _In progress_
 
 
 ### * Lord Nyte Hawk Corpse Nyte Armor Crafter | (Nyte Armor Quest)
-`Highest enemy level:`
+`Highest enemy level:`<br/><br/>
+
+> *Lord Nyte Hawk looks up at you and says*<br/><br/>
+> So you call yourself a warrior. Why not prove it by slaying the creature called the Nyte Dragon! He will not be easy to kill. I heard he was seen within Destard Dungeon. IF you prove worthy, you will gain some armor he drops called: Nytes Armor.
 
 _In progress_
 
@@ -523,6 +525,50 @@ _In progress_
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
+
+### * Craftman Quest
+`Highest enemy level:`
+
+_In progress_
+
+ <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
+
+### * S.O.U.P. Quest
+<img width="252" height="102" alt="Soup quest giver" src="https://github.com/user-attachments/assets/43c0067d-ab8c-430b-b41c-5cf4aaaf0f2f" />
+<br/>
+
+`Highest enemy level: ~350`
+<br/><br/>
+
+> Alas, what a world we live in. We are plagued by a Sewer rat Of Unusual Power (S.O.U.P.) Go kill the monster and I would be in your debt forever. Kill the SOUP babies in the nearby swamp, until you find an invitation to the monster bash. Drop the Invitation in the blue box to spawn the S.O.U.P. Loot his head from his corpse. Bring me the Rat's head to prove he is dead. Please hurry! I will reward you greatly.
+
+***
+<details><summary>**Spoiler**  Quest Walkthrough   **Spoiler**</summary><br/><br/>
+This quest is really simple, kill the baby rats, get an invite item, drop it into the chest, then kill the mama rat. <br/><br/>
+For the location, go to Destard, Trammel (Specifically trammel), Then walk south from the gate, don't go into the dungeon.
+<br/><br/>
+<img width="307" height="93" alt="invite item" src="https://github.com/user-attachments/assets/3fee0039-7ea5-4eeb-b6bd-292d05d4496e" />
+<img width="377" height="130" alt="Invite chest" src="https://github.com/user-attachments/assets/a7244614-9a7b-4663-b51d-c13a47f89e84" />
+<img width="387" height="128" alt="Enemy to kill" src="https://github.com/user-attachments/assets/e4e4b8d7-ff08-46d7-b8dd-626c9cca5502" /><br/><br/>
+
+The item looks like a golden head: <br/>
+<img width="40" height="33" alt="Head to turn in" src="https://github.com/user-attachments/assets/964bb15c-6a65-4601-9aaa-a58386d44af1" /> <br/><br/>
+
+Drop the item onto the original quest giver, then a reward gump will appear onto your screen.
+</details>
+
+***
+<details><summary>**Spoiler**  SOUP Reward Gallery   **Spoiler**</summary><br/><br/>
+After you turn in the head from the SOUP rat, you get a choice between a sword or a composite bow, both are identical in stats.<br/><br/>
+<img width="237" height="598" alt="Sword of soup" src="https://github.com/user-attachments/assets/c1b5728f-5fd8-4830-b307-df13ec7aebc0" />
+<img width="236" height="643" alt="Soup Bow" src="https://github.com/user-attachments/assets/8d35785b-a733-4388-90ce-427aee1fc56a" />
+
+
+
+</details>
+
+***
+ <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
 
 

@@ -404,12 +404,45 @@ _In progress_
 
 
 ### * Lord Nyte Hawk Corpse Nyte Armor Crafter | (Nyte Armor Quest)
-`Highest enemy level:`<br/><br/>
+<img width="501" height="102" alt="Quest giver" src="https://github.com/user-attachments/assets/0a5a2eea-2018-4d2c-804f-0915324cb90a" />
+
+`Highest enemy level: ~750 (Feels like 3000)`<br/><br/>
 
 > *Lord Nyte Hawk looks up at you and says*<br/><br/>
 > So you call yourself a warrior. Why not prove it by slaying the creature called the Nyte Dragon! He will not be easy to kill. I heard he was seen within Destard Dungeon. IF you prove worthy, you will gain some armor he drops called: Nytes Armor.
 
-_In progress_
+<details><summary>Quest Walkthrough and Spoilers</summary>
+<br/><br/>
+
+***
+<details><summary>Nyte Dragon w/ Location</summary>
+<br/>
+<img width="431" height="230" alt="nyte dragon" src="https://github.com/user-attachments/assets/daa64eb1-9a73-4f0b-b3b4-770e7b5dcf4d" /><br/><br/>
+While the quest on this wiki is currently organized by highest enemy level (soon to be changed), this enemy is a bit decieving. The Nyte Dragon is leveled at around 750, however, with my current build, this dragon can decimate your merc in low-mid gear, if you aren't healing them. I'd estimate the dragon level to be around 2500-3200 so plan ahead, I'd challenge the dragon a bit later, however, the gear isn't too great and is similar to newb armor without the skill increases.<br/><br/>
+
+> If you have a way to kill the dragon easier at lower levels, please msg FrostyTF to update the guide
+
+<br/><br/>
+
+For the location of the dragon, you will need to go to Felucca, it only spawns on this facet. Go into Destard, then go to the second level with the shadow wyrms. You will see the Nyte dragons with the daemons. There will normally be two dragons that spawn together, so be prepared to either pull one, or fight both. <br/><br/>
+
+When you kill the dragon, it will drop two regeneration crystals (Pictured below), and will have a chance to drop a piece of the nyte armor.<br/>
+
+<img width="222" height="103" alt="Regen Crystal" src="https://github.com/user-attachments/assets/ac9e13d2-d52a-4fac-9538-c66537f4fc27" /><br/><br/>
+
+You can drop the crystal (specifically one) onto the quest giver, he will give you a piece of Nyte gear.
+
+
+</details>
+
+***
+<details><summary>NyteHawk Rewards Gallery</summary>
+In progress
+</details>
+
+***
+<br/><br/>
+</details>
 
  <!-- --------------------------End of Walkthrough Section-------------------------------------------------------------- -->
 
@@ -646,7 +679,8 @@ This wiki is community-driven. If you wish to help document Quest Hall content:
 Contributor Log
 
 For future implementation:
--Sort the quests in the future by highest enemy level, make the categories the level range (i.e. 100-200, 201-300), format them h1, change quest titles to h2
+-Sort the quests in the future by a better metric, enemy levels aren't very reliable, insane clown posse quest has enemies lvl 1000+, but with armor piercing, they only have like 60 health, so they are one shot to a new player, and for the nyte hawk quest, dragons are lvl 750+, but feel level 3000+, maybe sort by new player, mid game, end game? based on the armor rewards.
+
 -If needed, some quests can have a tips section to help "cheese" the quest
 -Some custom quests aren't in the quest hall, I'll seek them out and do them to input their information after the quest hall quests.
 -For quests with RNG drops, find probabilities (Prob ask Doom) to add to the section

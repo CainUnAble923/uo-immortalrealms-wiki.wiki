@@ -17,11 +17,11 @@ Added along-side the quest giver names are shorter versions of the quests for ea
 <br/><br/><br/><br/>
 # Quests <br/><br/>
 **Table of Contents**<br/><br/>
-* [Levels 0-200](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/_edit#monster-level-0-200-)<br/>
-* [Levels 201-500](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/_edit#monster-level-201-500-)<br/>
-* [Levels 501-800](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/_edit#monster-level-501-800-)<br/>
-* [Levels 801-1000+](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/_edit#monster-level-801-1000-)
-* [Levels N/A](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/_edit#monster-level-na-)<br/><br/>
+* [Levels 0-200](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/#monster-level-0-200-)<br/>
+* [Levels 201-500](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/#monster-level-201-500-)<br/>
+* [Levels 501-800](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/#monster-level-501-800-)<br/>
+* [Levels 801-1000+](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/#monster-level-801-1000-)
+* [Levels N/A](https://github.com/CainUnAble923/uo-immortalrealms-wiki/wiki/Quest-Walkthroughs/#monster-level-na-)<br/><br/>
 
 ***
 

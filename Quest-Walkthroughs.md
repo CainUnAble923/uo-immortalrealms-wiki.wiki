@@ -1,4 +1,9 @@
 <!-- Image for the quest walkthroughs should go here --> 
+<br/><br/>
+
+![Quest header Image](https://github.com/user-attachments/assets/36883bea-b75a-4809-b0be-078372c158cd)
+
+<br/><br/><br/>
 # Quest Hall (Walkthroughs and Quest Information)
 <br/>
 Below are the different quest walkthroughs that are currently in the Quest Hall (located in the misc. category in the moongate). It's encouraged to experience these quests for yourself using the hints in-game, however, you may get stuck, so direct information will be marked with a spoiler.
